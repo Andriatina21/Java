@@ -1,0 +1,51 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.scene.control.*?>
+<?import javafx.scene.layout.*?>
+<?import javafx.scene.shape.Line?>
+
+<AnchorPane prefHeight="450.0" prefWidth="450.0" xmlns="http://javafx.com/javafx/23.0.1"
+            xmlns:fx="http://javafx.com/fxml/1" fx:controller="com.example.project.EditAchat"
+            style="-fx-background-color: #f5f5f5;">
+    <VBox alignment="TOP_CENTER" spacing="15" style="-fx-padding: 20;">
+        <Label text="ÉDITION ACHAT" style="-fx-font-size: 18; -fx-font-weight: bold; -fx-text-fill: #2c3e50;"/>
+        <Line endX="400" stroke="#bdc3c7" strokeWidth="1"/>
+
+        <GridPane hgap="15" vgap="15" style="-fx-padding: 20;">
+            <columnConstraints>
+                <ColumnConstraints hgrow="SOMETIMES" prefWidth="120"/>
+                <ColumnConstraints hgrow="SOMETIMES" prefWidth="250"/>
+            </columnConstraints>
+            <rowConstraints>
+                <RowConstraints prefHeight="40"/>
+                <RowConstraints prefHeight="40"/>
+                <RowConstraints prefHeight="40"/>
+                <RowConstraints prefHeight="40"/>
+                <RowConstraints prefHeight="40"/>
+            </rowConstraints>
+
+            <children>
+                <Label text="Num Achat:" style="-fx-font-weight: bold; -fx-text-fill: #34495e;"/>
+                <Label text="Nom:" style="-fx-font-weight: bold; -fx-text-fill: #34495e;" GridPane.rowIndex="1"/>
+                <Label text="Voiture existant:" style="-fx-font-weight: bold; -fx-text-fill: #34495e;" GridPane.rowIndex="2"/>
+                <Label text="Date:" style="-fx-font-weight: bold; -fx-text-fill: #34495e;" GridPane.rowIndex="3"/>
+                <Label text="Qte:" style="-fx-font-weight: bold; -fx-text-fill: #34495e;" GridPane.rowIndex="4"/>
+
+                <TextField fx:id="txtNumAchat" style="-fx-font-size: 14; -fx-pref-height: 35;" GridPane.columnIndex="1"/>
+                <ComboBox fx:id="comboNom" style="-fx-font-size: 14; -fx-pref-height: 35;" GridPane.columnIndex="1" GridPane.rowIndex="1"/>
+                <ComboBox fx:id="comboVoiture" style="-fx-font-size: 14; -fx-pref-height: 35;" GridPane.columnIndex="1" GridPane.rowIndex="2"/>
+                <DatePicker fx:id="dateAchat" style="-fx-font-size: 14; -fx-pref-height: 35;" GridPane.columnIndex="1" GridPane.rowIndex="3"/>
+                <TextField fx:id="txtQte" style="-fx-font-size: 14; -fx-pref-height: 35;" GridPane.columnIndex="1" GridPane.rowIndex="4"/>
+            </children>
+        </GridPane>
+
+        <ButtonBar style="-fx-padding: 20 0 0 0;">
+            <buttons>
+                <Button fx:id="btnCancelEditAchat" onAction="#handleCancelEditAchat" text="Annuler"
+                        style="-fx-background-color: #e74c3c; -fx-text-fill: white; -fx-font-weight: bold; -fx-font-size: 14; -fx-pref-width: 120; -fx-pref-height: 40;"/>
+                <Button fx:id="btnSaveEditAchat" onAction="#handleSaveEditAchat" text="Sauvegarder"
+                        style="-fx-background-color: #27ae60; -fx-text-fill: white; -fx-font-weight: bold; -fx-font-size: 14; -fx-pref-width: 120; -fx-pref-height: 40;"/>
+            </buttons>
+        </ButtonBar>
+    </VBox>
+</AnchorPane>

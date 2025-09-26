@@ -1,0 +1,110 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.scene.control.*?>
+<?import javafx.scene.layout.*?>
+<?import javafx.scene.shape.*?>
+<?import javafx.scene.text.Font?>
+<?import javafx.geometry.Insets?>
+<?import javafx.scene.paint.Color?>
+
+<AnchorPane xmlns="http://javafx.com/javafx/17"
+            xmlns:fx="http://javafx.com/fxml/1"
+            style="-fx-background-color: #f8f9fa;"
+            prefHeight="600.0" prefWidth="900.0">
+
+    <!-- En-tête clair -->
+    <VBox alignment="CENTER" spacing="10"
+          style="-fx-background-color: #e9ecef; -fx-padding: 30;"
+          AnchorPane.topAnchor="0.0" AnchorPane.leftAnchor="0.0" AnchorPane.rightAnchor="0.0">
+
+        <Label text="AutoLuxe">
+            <font>
+                <Font size="36.0" name="System Bold"/>
+            </font>
+            <textFill>
+                <Color fx:constant="BLACK"/>
+            </textFill>
+        </Label>
+
+        <Label text="Gestion de Véhicules d'Exception">
+            <font>
+                <Font size="16.0" name="System Italic"/>
+            </font>
+            <textFill>
+                <Color fx:constant="DARKSLATEGRAY"/>
+            </textFill>
+        </Label>
+    </VBox>
+
+    <!-- Contenu principal -->
+    <VBox alignment="CENTER" spacing="40.0"
+          AnchorPane.topAnchor="180.0"
+          AnchorPane.leftAnchor="40.0" AnchorPane.rightAnchor="40.0" AnchorPane.bottomAnchor="40.0">
+
+        <!-- Représentation visuelle d'une voiture -->
+        <StackPane>
+            <Rectangle arcHeight="20.0" arcWidth="20.0" width="300.0" height="120.0"
+                       fill="#e9ecef" stroke="#adb5bd" strokeWidth="2.0" />
+            <Rectangle width="280.0" height="80.0"
+                       layoutY="20.0" fill="#dee2e6" />
+            <Circle radius="25.0" fill="#495057" layoutX="-80.0" layoutY="60.0"/>
+            <Circle radius="25.0" fill="#495057" layoutX="80.0" layoutY="60.0"/>
+        </StackPane>
+
+        <!-- Zone de texte -->
+        <VBox alignment="CENTER" spacing="10.0">
+            <Label text="Bienvenue sur AutoLuxe">
+                <font>
+                    <Font size="28.0" name="System Bold"/>
+                </font>
+                <textFill>
+                    <Color fx:constant="BLACK"/>
+                </textFill>
+            </Label>
+
+            <Label text="Votre solution complète pour la gestion de véhicules premium">
+                <font>
+                    <Font size="16.0"/>
+                </font>
+                <textFill>
+                    <Color fx:constant="GRAY"/>
+                </textFill>
+            </Label>
+
+            <Label text="◈ ◈ ◈">
+                <font>
+                    <Font size="20.0"/>
+                </font>
+                <textFill>
+                    <Color fx:constant="DODGERBLUE"/>
+                </textFill>
+                <padding>
+                    <Insets top="20.0" bottom="20.0"/>
+                </padding>
+            </Label>
+
+            <Label text="Simplifiez votre gestion automobile\navec une interface intuitive et moderne">
+                <font>
+                    <Font size="14.0"/>
+                </font>
+                <textFill>
+                    <Color fx:constant="DARKSLATEGRAY"/>
+                </textFill>
+            </Label>
+        </VBox>
+
+        <!-- Pied de page -->
+        <HBox alignment="CENTER" spacing="30.0">
+            <Line endX="150.0" stroke="#ced4da"/>
+            <Label text="© 2025 AutoLuxe - Tous droits réservés">
+                <font>
+                    <Font size="12.0"/>
+                </font>
+                <textFill>
+                    <Color fx:constant="GRAY"/>
+                </textFill>
+            </Label>
+            <Line endX="150.0" stroke="#ced4da"/>
+        </HBox>
+    </VBox>
+</AnchorPane>
